@@ -46,7 +46,7 @@ AI-assisted pre-accounting for SMEs: invoices, accounts, collections and due dat
 <td width="50%" valign="top">
 <a href="https://github.com/codeXik/transferio-showcase"><img src="images/transferio.webp" alt="Transferio"></a>
 <h3>Transferio</h3>
-Windows app for Zirve → Luca accounting data migration: read-only, real pre-flight checks, balanced packages.<br>
+Windows app for Zirve → Luca accounting data migration: automatic transfer, read-only on Zirve, trial-balance check against Zirve. Paid, contact for a licence.<br>
 <sub>Windows desktop · SQL Server</sub><br>
 <a href="https://skynonlabs.com/transferio.html">Site</a> · <a href="https://github.com/codeXik/transferio-showcase">Showcase</a>
 </td>
