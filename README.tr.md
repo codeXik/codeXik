@@ -10,6 +10,7 @@ Kaynak kodlar özeldir; her projenin herkese açık bir **vitrin** reposu vardı
 - **Mai Tools:** e-Fatura, e-Arşiv, e-Defter için tarayıcıda çalışan, verisi cihazdan çıkmayan araçlar → [vitrin](https://github.com/codeXik/mai-tools-showcase)
 - **Transferio:** Zirve'den Luca'ya veri aktarımını hazırlayan Windows uygulaması. → [vitrin](https://github.com/codeXik/transferio-showcase)
 - **Skynon SEO:** Şirket içi SEO paneli; sayfa ve site denetimi, PageSpeed, yapay zekâ ile öncelik sıralı rapor. → [vitrin](https://github.com/codeXik/skynon-seo-showcase)
+- **Panelia:** Animasyonlu tarih kanalları için üretim paneli; senaryodan YouTube paketine tek ekran. İsteğe göre panel geliştiriyoruz. → [vitrin](https://github.com/codeXik/panelia)
 - **e-Defter Denetim Merkezi:** Açık kaynak e-Defter ön denetim aracı. → [repo](https://github.com/codeXik/edefter-denetim-merkezi)
 - **tr-vergi:** Açık kaynak vergi hesaplayıcıları: gelir vergisi, KDV tevkifatı, İTO harçları (TypeScript, MIT). → [repo](https://github.com/codeXik/tr-vergi)
 

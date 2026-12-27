@@ -1,7 +1,7 @@
 <h2 align="center">Hi, I'm Umut 👋</h2>
 <p align="center"><b>Founder of <a href="https://skynonlabs.com/">Skynon Labs</a></b>: browser extensions, mobile apps and SaaS tools, designed and shipped end to end.</p>
 <p align="center">
-<img src="https://img.shields.io/badge/products_live-7-0a7cff" alt="7 products">
+<img src="https://img.shields.io/badge/products_live-8-0a7cff" alt="8 products">
 <img src="https://img.shields.io/badge/store_listings-Chrome_·_Edge_·_Firefox_·_Google_Play-222" alt="Stores">
 <img src="https://img.shields.io/badge/UI_languages-up_to_19-2ea44f" alt="19 languages">
 </p>
@@ -66,7 +66,13 @@ In-house SEO panel: exact on-page, schema and site checks, mobile PageSpeed, and
 <sub>Python · FastAPI · SQLite · AI reports</sub><br>
 <a href="https://github.com/codeXik/skynon-seo-showcase">Showcase</a> · <i>internal tool</i>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://github.com/codeXik/panelia"><img src="images/panelia.webp" alt="Panelia"></a>
+<h3>Panelia</h3>
+Production dashboard for animated history channels: script, fact check, battle animation, narration, Shorts and YouTube package on one screen. We build panels like this to order.<br>
+<sub>Python · custom renderer · live dashboard</sub><br>
+<a href="https://skynonlabs.com/panelia.html">Site</a> · <a href="https://github.com/codeXik/panelia">Showcase</a>
+</td>
 </tr>
 </table>
 
